@@ -2,7 +2,7 @@
 ## ffmpeg + VMAF issues
 ab-av1 relies on having a recent ffmpeg compiled with libvmaf & having the VMAF models accessible. This can be tested with
 ```
-ffmpeg -i vid.av1.mp4 -i vid.mp4 -lavfi libvmaf -f null -
+ffmpeg -i vid.mp4 -i vid2.mp4 -lavfi libvmaf -f null -
 ```
 
 If this doesn't work try
