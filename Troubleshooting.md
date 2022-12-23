@@ -6,6 +6,5 @@ ffmpeg -i vid.mp4 -i vid2.mp4 -lavfi libvmaf -f null -
 ```
 
 If this doesn't work try
-* Switching to [ffmpeg static](https://johnvansickle.com/ffmpeg/)
 * Manually downloading [VMAF models](https://github.com/Netflix/vmaf/tree/master/model) to `/usr/local/share/model/`
   (at least models `vmaf_v0.6.1.json` & `vmaf_4k_v0.6.1.json`).
